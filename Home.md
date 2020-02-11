@@ -20,4 +20,4 @@ Replace every instance of "C:/NO$GBA.exe" with the path to the No$Gba executable
 - Open the project with VSCode.
 -  Hit Ctrl+Shift+B to build and run the project.
 
-_Setup designed by_ [Menno Markus](https://github.com/MennoMarkus)
+_Setup designed by [Menno Markus](https://github.com/MennoMarkus)_
